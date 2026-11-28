@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="TimeConverterCSharp.Tests/TimeConverterCSharp.Tests.csproj" Id="55b7dfef-47dd-4154-8caf-d53ac9e11a96" />
   <Project Path="TimeConverterCSharp/TimeConverterCSharp.csproj" />
 </Solution>
